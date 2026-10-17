@@ -34,20 +34,12 @@ Designed and built a custom automated test rig using primarily off-the-shelf com
 
 <table style="width:100%; text-align:center;">
   <tr>
-    <td><img src="/images/IMAGE" style="width:100%; max-width:220px; max-height:220px;"></td>
-    <td><img src="/images/IMAGE" style="width:100%; max-width:220px; max-height:220px;"></td>
+    <td><img src="/images/testrig4.jpg" style="width:100%; max-width:220px; max-height:220px;"></td>
+    <td><img src="/images/testrig3.jpg" style="width:100%; max-width:220px; max-height:220px;"></td>
   </tr>
   <tr>
-    <td><em>Initial Design</em></td>
-    <td><em>Prototype and Final Part</em></td>
+    <td><em>Side View, Tire Hidden for Visibility</em></td>
+    <td><em>Top View</em></td>
   </tr>
 
-  <tr>
-    <td><img src="/images/IMAGE" style="width:100%; max-width:400px;"></td>
-    <td><img src="/images/IMAGE" style="width:100%; max-width:400px;"></td>
-  </tr>
-  <tr>
-    <td><em>Data Preprocessing</em></td>
-    <td><em>RMS Comparison Between Bikes</em></td>
-  </tr>
 </table>
